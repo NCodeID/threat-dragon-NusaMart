@@ -25,7 +25,7 @@
     ],
     "diagrams": [
       {
-        "id": 0,
+        "id": 2,
         "title": "New STRIDE diagram",
         "diagramType": "STRIDE",
         "placeholder": "New STRIDE diagram description",
@@ -34,7 +34,7 @@
         "cells": []
       }
     ],
-    "diagramTop": 1,
+    "diagramTop": 3,
     "reviewer": "",
     "threatTop": 0
   }
