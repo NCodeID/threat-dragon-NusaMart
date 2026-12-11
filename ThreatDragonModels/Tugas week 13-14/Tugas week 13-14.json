@@ -1,0 +1,41 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0.0",
+  "released_at": "2026-12-11",
+  "summary": {
+    "title": "Tugas week 13-14",
+    "owner": "Kelompok XX (Keamanan Siber CAK3CAB3)",
+    "description": "Belum ada",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [
+      {
+        "name": "Natan Winson Pratama (103072400025)"
+      },
+      {
+        "name": "Nayottama Lucky Mustafa (1030724300xx)"
+      },
+      {
+        "name": "Yoga Perkasa Didik (103072400xxx)"
+      }
+    ],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "New STRIDE diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
