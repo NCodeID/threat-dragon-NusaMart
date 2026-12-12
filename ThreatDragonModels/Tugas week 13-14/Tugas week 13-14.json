@@ -1782,49 +1782,250 @@
             }
           },
           {
-            "shape": "flow",
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F-01 akses browser",
-              "description": "Akses katalog, login, checkout, status order",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "HTTPS",
-              "threats": [],
-              "trustBoundaryIds": []
+            "position": {
+              "x": 680,
+              "y": 780
             },
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-01 akses browser"
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D3 Log Aplikasi"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
                   }
                 },
-                "position": 0.5
-              }
-            ],
-            "id": "4bd681b4-1662-49dc-8950-432e0e0e871a",
-            "source": {
-              "cell": "f183783b-f3d1-532d-9922-09e430466aaf"
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "b8397fdb-32fb-4632-b9b2-02aaaecb70fa"
+                },
+                {
+                  "group": "right",
+                  "id": "32f02de1-76d1-47ef-8b36-65e79bed4edf"
+                },
+                {
+                  "group": "bottom",
+                  "id": "86282536-865c-4611-87fc-121714544c16"
+                },
+                {
+                  "group": "left",
+                  "id": "8fa79cc7-d309-4b79-80ca-4d8d87489c61"
+                }
+              ]
             },
-            "target": {
-              "cell": "3c0bc9f1-6cf4-51f1-ae57-09c82fb5d021"
+            "id": "85f0333f-9554-40e8-a85b-0dad89fd4560",
+            "data": {
+              "name": "D3 Log Aplikasi",
+              "description": "Login gagal, error server, perubahan status order; zona aplikasi (asumsi A-1), retensi 14 hari (SEC-11, SEC-12).",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": true,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            }
+          },
+          {
+            "position": {
+              "x": 1310,
+              "y": 720
             },
-            "vertices": [
-              {
-                "x": 260,
-                "y": 240
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D4 Backup Database"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
-            ]
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "968da985-dfb5-4873-998d-51587ed5f820"
+                },
+                {
+                  "group": "right",
+                  "id": "04e4662b-08d8-43a3-8f08-c482de2edad8"
+                },
+                {
+                  "group": "bottom",
+                  "id": "fac21f56-29e2-4bd9-b14e-454a2120957c"
+                },
+                {
+                  "group": "left",
+                  "id": "8758cf8a-c41f-418b-ae91-acfef0dd2620"
+                }
+              ]
+            },
+            "id": "f87e5fa1-a9a3-423f-a6a1-926b5e276b0d",
+            "data": {
+              "name": "D4 Backup Database",
+              "description": "Backup otomatis tiap malam ke cloud terpisah secara logis; membawa seluruh data pelanggan (SEC-15, SEC-16).",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            }
           },
           {
             "shape": "flow",
@@ -2252,6 +2453,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -2273,14 +2486,7 @@
               "network": "publik"
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-09 HTTPS aksi"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-09 HTTPS aksi"
             ],
             "id": "9a23ac1e-6120-4cd9-a35c-b2512d42d8e7",
             "source": {
@@ -3249,7 +3455,13 @@
             },
             "target": {
               "cell": "57ec0cd2-058c-598d-bc33-b86d264750f8"
-            }
+            },
+            "vertices": [
+              {
+                "x": 1310,
+                "y": 820
+              }
+            ]
           },
           {
             "shape": "trust-boundary-curve",
@@ -3357,252 +3569,6 @@
             "vertices": []
           },
           {
-            "position": {
-              "x": 700,
-              "y": 700
-            },
-            "size": {
-              "width": 195,
-              "height": 85
-            },
-            "attrs": {
-              "text": {
-                "text": "D3 Log Aplikasi"
-              },
-              "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              },
-              "bottomLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "store",
-            "zIndex": 5,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "b8397fdb-32fb-4632-b9b2-02aaaecb70fa"
-                },
-                {
-                  "group": "right",
-                  "id": "32f02de1-76d1-47ef-8b36-65e79bed4edf"
-                },
-                {
-                  "group": "bottom",
-                  "id": "86282536-865c-4611-87fc-121714544c16"
-                },
-                {
-                  "group": "left",
-                  "id": "8fa79cc7-d309-4b79-80ca-4d8d87489c61"
-                }
-              ]
-            },
-            "id": "85f0333f-9554-40e8-a85b-0dad89fd4560",
-            "data": {
-              "name": "D3 Log Aplikasi",
-              "description": "Login gagal, error server, perubahan status order; zona aplikasi (asumsi A-1), retensi 14 hari (SEC-11, SEC-12).",
-              "type": "tm.Store",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "isALog": true,
-              "storesCredentials": false,
-              "isEncrypted": false,
-              "isSigned": false
-            }
-          },
-          {
-            "position": {
-              "x": 1310,
-              "y": 880
-            },
-            "size": {
-              "width": 195,
-              "height": 85
-            },
-            "attrs": {
-              "text": {
-                "text": "D4 Backup Database"
-              },
-              "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              },
-              "bottomLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "store",
-            "zIndex": 5,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "968da985-dfb5-4873-998d-51587ed5f820"
-                },
-                {
-                  "group": "right",
-                  "id": "04e4662b-08d8-43a3-8f08-c482de2edad8"
-                },
-                {
-                  "group": "bottom",
-                  "id": "fac21f56-29e2-4bd9-b14e-454a2120957c"
-                },
-                {
-                  "group": "left",
-                  "id": "8758cf8a-c41f-418b-ae91-acfef0dd2620"
-                }
-              ]
-            },
-            "id": "f87e5fa1-a9a3-423f-a6a1-926b5e276b0d",
-            "data": {
-              "name": "D4 Backup Database",
-              "description": "Backup otomatis tiap malam ke cloud terpisah secara logis; membawa seluruh data pelanggan (SEC-15, SEC-16).",
-              "type": "tm.Store",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "isALog": false,
-              "storesCredentials": false,
-              "isEncrypted": false,
-              "isSigned": false
-            }
-          },
-          {
             "shape": "flow",
             "width": 200,
             "height": 100,
@@ -3642,8 +3608,8 @@
             },
             "vertices": [
               {
-                "x": 260,
-                "y": 240
+                "x": 900,
+                "y": 460
               }
             ]
           },
@@ -3687,8 +3653,12 @@
             },
             "vertices": [
               {
-                "x": 260,
-                "y": 240
+                "x": 970,
+                "y": 530
+              },
+              {
+                "x": 900,
+                "y": 670
               }
             ]
           },
@@ -3732,10 +3702,25 @@
             },
             "vertices": [
               {
-                "x": 260,
-                "y": 240
+                "x": 777.5,
+                "y": 690
               }
-            ]
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           },
           {
             "shape": "flow",
@@ -3777,8 +3762,8 @@
             },
             "vertices": [
               {
-                "x": 260,
-                "y": 240
+                "x": 920,
+                "y": 1000
               }
             ]
           },
@@ -3822,8 +3807,8 @@
             },
             "vertices": [
               {
-                "x": 260,
-                "y": 240
+                "x": 1540,
+                "y": 480
               }
             ]
           }
