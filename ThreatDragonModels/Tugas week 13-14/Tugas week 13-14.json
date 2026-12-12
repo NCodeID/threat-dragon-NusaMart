@@ -42,8 +42,8 @@
                 "text": "Pengunjung / Pelanggan"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -140,9 +140,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "providesAuthentication": false
+              "threats": [
+                {
+                  "id": "1a057a88-11eb-4d58-89a5-80dff69ed064",
+                  "title": "T13 - Pelanggan tertipu pesan email atau situs tiruan yang mengatasnamakan NusaMart",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Spoofing",
+                  "description": "Skor 2 (L=1 x I=2), Low. L=1 karena butuh rekayasa sosial dari luar sistem utama NusaMart. I=2 karena merusak kepercayaan sebagian pelanggan dan memicu keluhan penipuan.",
+                  "mitigation": "Rujukan ASVS 4.0.3: tidak ada kontrol ASVS 4.0.3 yang tepat (SPF, DKIM, DMARC di luar cakupan ASVS). Domain email dengan SPF, DKIM, DMARC, serta pemberitahuan resmi bahwa NusaMart tidak meminta password lewat email.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1013,
+                  "score": "2"
+                }
+              ],
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
@@ -159,8 +177,8 @@
                 "text": "Staf Operasional"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -257,9 +275,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "providesAuthentication": false
+              "threats": [
+                {
+                  "id": "bd65e20a-f104-4237-a471-cca196312d86",
+                  "title": "T02 - Pembajakan akun staf operasional karena masuk dashboard hanya memakai kata sandi tanpa lapisan pengaman kedua",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Skor 9 (L=3 x I=3), High. L=3 karena kontrol SEC-04 memastikan staf operasional belum memakai MFA sehingga sandi bocor atau tebakan langsung tembus. I=3 karena pelaku menguasai katalog, harga, dan data order.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V2.2.1, V2.8.1, V3.2.1, V3.3.1. MFA TOTP wajib untuk staf dan admin, password policy, batas sesi, notifikasi login baru.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1002,
+                  "score": "9"
+                }
+              ],
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
@@ -393,8 +429,8 @@
                 "text": "Customer \nWeb App"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -491,9 +527,44 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "isWebApplication": true
+              "threats": [
+                {
+                  "id": "c7710148-af72-41b2-abad-d4518e84d9f6",
+                  "title": "T05 - Pelanggan dapat mengintip detail pesanan, nomor telepon, dan alamat pelanggan lain (celah akses antar akun)",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena pemeriksaan kepemilikan data per pelanggan di sisi server belum terverifikasi (Bagian 8.1) dan tidak ada kewajiban pengujian keamanan sebelum rilis (SEC-21), tetapi tidak ada bukti akses silang yang pernah terjadi. I=3 karena menyangkut privasi dua belas ribu pelanggan dan risiko regulasi.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.1, V4.1.3, V4.2.1, V13.1.4. Otorisasi tingkat objek di setiap endpoint, default deny, ID acak, uji otomatis BOLA.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1005,
+                  "score": "6"
+                },
+                {
+                  "id": "b2eb5dad-28ea-4560-a9d5-bc30371ae844",
+                  "title": "T14 - Pembeli nakal mencoba mengubah angka harga atau keranjang di peramban sebelum dikirim ke server",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Tampering",
+                  "description": "Skor 2 (L=1 x I=2), Low. L=1 karena di DFD Level 2 proses 3.2 sudah dirancang membaca harga asli dari D1 PostgreSQL. I=2 jika ditemukan celah pada salah satu jalur promo yang masih mempercayai masukan peramban.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V13.2.2, V5.1.3. Harga dan total selalu dihitung ulang di server dari D1, input dari klien tidak dipercaya.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1014,
+                  "score": "2"
+                }
+              ],
+              "hasOpenThreats": true,
+              "isWebApplication": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -510,8 +581,8 @@
                 "text": "Admin Web \nDashboard"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -608,9 +679,57 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "isWebApplication": true
+              "threats": [
+                {
+                  "id": "e5fdecb3-3e83-457a-a759-e089f26c5159",
+                  "title": "T03 - Perubahan harga jual atau jumlah stok secara tidak sah yang merugikan omzet toko",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena membutuhkan akun staf yang dibajak atau celah otorisasi, namun kontrol perubahan harga belum diuji (Bagian 8.1). I=3 karena produk bisa dibeli jauh di bawah harga modal.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.3, V4.2.1, V11.1.1, V7.1.1. RBAC formal, persetujuan ganda untuk perubahan harga besar, validasi sisi server, audit perubahan.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1003,
+                  "score": "6"
+                },
+                {
+                  "id": "b750a154-5cfc-4cb1-9d45-ae660d7b7d0c",
+                  "title": "T06 - Staf operasional mengakses fungsi sensitif administrator seperti pengembalian dana, ubah status bayar, atau kelola akun dan konfigurasi",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena pembedaan peran dasar ada (SEC-05) namun matriks hak akses sensitif belum terdokumentasi formal (Bagian 3). I=3 karena menyentuh dana dan status transaksi.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.1, V4.1.3, V4.2.1, V4.3.1. Otorisasi di sisi server untuk menu dan API admin, pemisahan peran, uji akses per peran.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1006,
+                  "score": "6"
+                },
+                {
+                  "id": "108b6d87-4442-4e8f-b582-f4f44528343e",
+                  "title": "T07 - Hak akses lama milik staf yang sudah pindah tugas atau keluar tetap aktif dan disalahgunakan",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Elevation of privilege",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena belum ada jadwal peninjauan akses berkala (SEC-06) dan terbukti terjadi keterlambatan pencabutan pada Peristiwa C. I=3 karena orang dalam tetap bebas mengakses sistem.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.1, V4.1.3, V3.3.4, V2.10.4. Prosedur offboarding dan review akses triwulanan, pencabutan sesi dan kredensial.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1007,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
+              "isWebApplication": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 2
+              }
             }
           },
           {
@@ -627,8 +746,8 @@
                 "text": "Nginx \nReverse \nProxy"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -725,8 +844,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "e9dbde11-e500-44fe-a919-c3f3f60f68ba",
+                  "title": "T08 - Halaman checkout macet total saat promosi besar akibat lonjakan trafik dan tidak adanya pembatasan permintaan",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Skor 6 (L=3 x I=2), High. L=3 karena sistem pernah melambat empat puluh menit saat promo (Peristiwa A) dan hanya ada satu lingkungan produksi. I=2 karena menghentikan penjualan sementara saat masa ramai.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V11.1.4, V11.1.3, V11.1.8. Rate limiting, cache katalog, autoscaling atau antrean, uji beban, alert ambang.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1008,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -859,8 +1000,8 @@
                 "text": "2.0 \nKatalog \n& Admin"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -957,8 +1098,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "7070731e-231a-4a10-96e0-48b8b6612e49",
+                  "title": "T09 - Perubahan harga, stok, atau status pesanan tidak memiliki catatan pelaku yang dapat dipertanggungjawabkan",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena aplikasi mencatat sebagian status order (SEC-11) namun integritas catatan dan prosedur review log belum ada (SEC-14, Bagian 8.1). I=2 karena menyulitkan audit selisih toko.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V7.1.1, V7.2.1, V7.3.1. Audit trail append-only untuk perubahan data toko, disimpan terpisah, retensi minimal 90 hari.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1009,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -1091,8 +1254,8 @@
                 "text": "4.0 \nPemrosesan \nPengiriman"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1189,8 +1352,43 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "8f8cc5bf-e032-44a1-a3d7-d6f83a76555e",
+                  "title": "T12 - Pemrosesan resi pengiriman dan pengiriman email nota berhenti saat layanan pihak ketiga terganggu atau dibanjiri permintaan",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Denial of service",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena bergantung pada jaringan luar melalui batas TB3 tanpa mekanisme antrean cadangan yang terverifikasi. I=2 karena pengiriman tertunda dan pelanggan tidak menerima kabar pesanan.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V11.1.8 (relevan sebagian). Antrean ulang dan alert untuk pengiriman resi dan email yang gagal, pemantauan status layanan pihak ketiga.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1012,
+                  "score": "4"
+                },
+                {
+                  "id": "dc09624b-a1e0-4091-a407-429e00171db5",
+                  "title": "T17 - Alamat atau nama penerima pada perintah pengiriman diubah sebelum dikirim ke ekspedisi sehingga barang salah tujuan",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena staf operasional tanpa MFA (SEC-04), matriks hak akses belum terdokumentasi (Bagian 3), dan SEC-11 hanya mencatat perubahan status order, bukan perubahan alamat. I=2 karena paket salah tujuan merugikan pelanggan dan toko, tetapi dampaknya terbatas pada pesanan yang diubah.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.2.1, V13.1.4, V7.1.1. Otorisasi ubah data pengiriman hanya untuk peran berwenang, validasi status order, audit perubahan.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1017,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -1454,8 +1652,8 @@
                 "text": "Payment Gateway (Eksternal)"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -1552,9 +1750,27 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "providesAuthentication": false
+              "threats": [
+                {
+                  "id": "6228eb26-a4a2-4687-abb5-64385a518379",
+                  "title": "T01 - Pesanan dianggap lunas lewat laporan pembayaran palsu melalui pintu webhook publik",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Spoofing",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena pintu webhook terbuka ke internet publik dan keaslian pengirim belum diverifikasi (Bagian 8.1), tetapi tidak ada bukti serangan (Peristiwa B hanya keterlambatan status) dan firewall (SEC-08) membatasi akses jaringan. I=3 karena barang terkirim tanpa ada uang masuk.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V13.2.6, V11.1.1, V9.1.1, V7.1.1. HMAC signature webhook dengan secret dirotasi, validasi order dan nominal, idempotency key, rekonsiliasi harian.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1001,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
+              "providesAuthentication": false,
+              "threatFrequency": {
+                "spoofing": 1,
+                "repudiation": 0
+              }
             }
           },
           {
@@ -1918,12 +2134,14 @@
                 "text": "D4 Backup Database"
               },
               "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeWidth": 2.5,
+                "strokeDasharray": null,
+                "stroke": "red"
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeWidth": 2.5,
+                "strokeDasharray": null,
+                "stroke": "red"
               }
             },
             "visible": true,
@@ -2019,12 +2237,45 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
+              "threats": [
+                {
+                  "id": "47c7373b-6755-45b9-9694-50478a708c9c",
+                  "title": "T18 - Data toko tidak bisa dipulihkan tepat waktu dari backup setelah rusak atau terhapus, sehingga transaksi sehari hilang dan toko berhenti beroperasi",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Denial of service",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena backup dibuat setiap malam dan restore pernah diuji di lingkungan uji (SEC-15, SEC-17), tetapi uji tidak terjadwal dan RTO/RPO belum ditetapkan (SEC-18). I=3 karena data hingga satu hari (hingga sekitar 600 pesanan saat promosi) dapat hilang dan layanan berhenti selama pemulihan.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V8.1.5, V8.1.6 (level 3, relevan sebagian). Uji restore terjadwal, RTO dan RPO tertulis, backup terpisah dan terenkripsi (asumsi A-5, A-6).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1018,
+                  "score": "6"
+                },
+                {
+                  "id": "bfa08db8-0897-472c-be0e-fa111a1c8fee",
+                  "title": "T20 - Berkas backup bocor sehingga salinan seluruh data pelanggan terbaca pihak luar",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Information disclosure",
+                  "description": "Skor 3 (L=1 x I=3), Medium. L=1 karena backup disimpan di layanan cloud yang terpisah secara logis (SEC-16) dan jaringan dilindungi firewall (SEC-08); enkripsi dan hak akses backup tidak disebut dalam kasus sehingga dicatat sebagai asumsi (A-5, lihat Bagian C), bukan kelemahan. I=3 karena backup memuat salinan seluruh data pelanggan dan hash password.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V6.4.1. Enkripsi backup, peran akses terpisah untuk backup, rotasi kunci (asumsi A-5).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1020,
+                  "score": "3"
+                }
+              ],
+              "hasOpenThreats": true,
               "isALog": false,
               "storesCredentials": false,
               "isEncrypted": false,
-              "isSigned": false
+              "isSigned": false,
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 1
+              }
             }
           },
           {
@@ -4343,8 +4594,8 @@
                 "text": "3.3 \nBuat Pending \nPayment"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4441,8 +4692,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "61da58a5-9cc0-4596-9143-c24f0aea3533",
+                  "title": "T04 - Pesanan diproses ganda atau stok menjadi minus akibat transaksi bersamaan dan status tidak konsisten",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Tampering",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena sudah tampak gejala keterlambatan dan rekonsiliasi manual pada Peristiwa A dan B serta idempotency belum diverifikasi. I=3 karena merusak akurasi stok dan keuangan.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V11.1.1, V11.1.6, V5.1.1. Validasi stok atomik di database, kunci transaksi, idempotency key checkout.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1004,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -4459,8 +4732,8 @@
                 "text": "3.4 \nInisiasi \nPembayaran"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4557,8 +4830,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "1c832fc4-48c6-48a4-80fa-1b7b4e7ca73c",
+                  "title": "T11 - Kunci rahasia penghubung ke payment gateway dan ekspedisi (API key dan webhook secret) bocor sehingga pihak luar dapat menyamar sebagai toko",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Skor 6 (L=2 x I=3), High. L=2 karena repositori privat (SEC-19), firewall (SEC-08), dan akses SSH terbatas (SEC-09) menahan akses, tetapi penyimpanan dan rotasi kunci belum terverifikasi (Bagian 8.1) serta tidak ada kewajiban peninjauan dan pengujian kode (SEC-20, SEC-21). I=3 karena kunci yang bocor memungkinkan pesanan lunas palsu (T01) dan permintaan atas nama toko ke penyedia.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V2.10.4, V6.4.1, V14.2.1, V9.1.1. Secret manager, rotasi 90 hari, kunci terpisah per integrasi, pemindaian rahasia di CI (asumsi A-4).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1011,
+                  "score": "6"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 0,
+                "informationDisclosure": 1,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -4687,8 +4982,8 @@
                 "text": "3.5 \nTerima & \nVerifikasi \nWebhook"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -4785,8 +5080,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "fbf93c2a-9b34-4a85-9662-fd13967f16ec",
+                  "title": "T10 - Perselisihan status pembayaran antara catatan toko dan penyedia pembayaran akibat hilangnya jejak notifikasi",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena log hanya disimpan empat belas hari (SEC-12) dan sudah terjadi selisih pada Peristiwa B. I=2 karena memicu sengketa pembayaran dengan pelanggan dan butuh rekonsiliasi manual.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V7.1.1, V7.2.1, V13.2.1. Arsip payload dan respons webhook, rekonsiliasi harian, retensi log 90 hari.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1010,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -8285,8 +8602,8 @@
                 "text": "2.3 \nKelola Media \nProduk"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -8383,8 +8700,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "4da84c89-474d-4f6f-8ff8-9c5fb6a45f1f",
+                  "title": "T16 - Foto atau media produk di penyimpanan cloud diganti atau ditimpa, termasuk karena aturan akses bucket terlalu longgar",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena pengaturan akses object storage belum terverifikasi (Bagian 8.1) dan akun staf tanpa MFA (SEC-04) dapat disalahgunakan. I=2 karena tampilan katalog dapat diganti dan merusak kepercayaan pembeli, tetapi D2 hanya memuat media produk yang memang tampil publik.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.3, V13.1.4, V12.5.2, V12.1.1, V12.4.1 (sebagian). Akses bucket media hanya lewat peran minimal, validasi jenis dan ukuran unggahan, versioning (asumsi A-6).",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1016,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -8401,8 +8740,8 @@
                 "text": "2.4 \nKelola Akun Staf \ndan Konfigurasi"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -8499,8 +8838,30 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false
+              "threats": [
+                {
+                  "id": "e83cf7a1-3d4f-47ff-a665-c83d51a03f3a",
+                  "title": "T19 - Perubahan akun staf, peran, atau pengaturan sistem oleh Administrator tidak meninggalkan jejak yang dapat dipertanggungjawabkan",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Repudiation",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena SEC-11 hanya mencatat login gagal, error server, dan perubahan status order sehingga perubahan akun dan konfigurasi tidak tercakup, dan log tidak ditinjau (SEC-14); Administrator sudah memakai MFA (SEC-03). I=2 karena penyalahgunaan hak administrator sulit dibuktikan.",
+                  "mitigation": "Rujukan ASVS 4.0.3: V7.1.1, V7.2.1. Catat semua aksi admin dan perubahan konfigurasi beserta pelaku dan waktu.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1019,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
             }
           },
           {
@@ -9004,12 +9365,14 @@
                 "text": "D3 Log Aplikasi"
               },
               "topLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeWidth": 2.5,
+                "strokeDasharray": null,
+                "stroke": "red"
               },
               "bottomLine": {
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
+                "strokeWidth": 2.5,
+                "strokeDasharray": null,
+                "stroke": "red"
               }
             },
             "visible": true,
@@ -9105,12 +9468,32 @@
               "isTrustBoundary": false,
               "outOfScope": false,
               "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
+              "threats": [
+                {
+                  "id": "9eea8aa3-577c-40a3-be53-1232a843d6ba",
+                  "title": "T15 - Catatan aktivitas aplikasi diubah atau dihapus untuk menutupi jejak perubahan harga, stok, atau status pesanan",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Skor 4 (L=2 x I=2), Medium. L=2 karena integritas dan audit log belum terverifikasi (Bagian 8.1) dan log berada di zona aplikasi yang sama (asumsi A-1), tetapi firewall (SEC-08) dan akses SSH terbatas (SEC-09) menahan akses. I=2 karena jejak perubahan harga dan status hilang, sementara log tidak ditinjau (SEC-14).",
+                  "mitigation": "Rujukan ASVS 4.0.3: V4.1.3, V7.3.3. Log aplikasi dikirim ke penyimpanan terpisah, hak hapus dan ubah log dibatasi, hash chain.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1015,
+                  "score": "4"
+                }
+              ],
+              "hasOpenThreats": true,
               "isALog": true,
               "storesCredentials": false,
               "isEncrypted": false,
-              "isSigned": false
+              "isSigned": false,
+              "threatFrequency": {
+                "tampering": 1,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             }
           },
           {
@@ -10314,7 +10697,7 @@
     ],
     "diagramTop": 3,
     "reviewer": "",
-    "threatTop": 1000
+    "threatTop": 1020
   },
   "release_version": "1.0.0",
   "released_at": "2026-12-11"
