@@ -5132,8 +5132,8 @@
           },
           {
             "position": {
-              "x": 932.5,
-              "y": 300
+              "x": 933,
+              "y": 340
             },
             "size": {
               "width": 240,
@@ -5706,6 +5706,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -5720,21 +5732,14 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": true,
-              "isPublicNetwork": false,
+              "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": [],
               "network": "publik"
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-03 HTTPS checkout"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-03 HTTPS checkout"
             ],
             "id": "03a3453a-ec97-4a07-941c-a37e3563cd11",
             "source": {
@@ -5822,12 +5827,7 @@
             "target": {
               "cell": "0446113b-08d2-53c5-8f92-e60e54ce52d1"
             },
-            "vertices": [
-              {
-                "x": 790,
-                "y": 10
-              }
-            ]
+            "vertices": []
           },
           {
             "shape": "flow",
@@ -6393,7 +6393,7 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": true,
-              "isPublicNetwork": false,
+              "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": [],
@@ -6857,6 +6857,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6871,21 +6883,14 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": false,
-              "isPublicNetwork": false,
+              "isPublicNetwork": true,
               "protocol": "",
               "threats": [],
               "trustBoundaryIds": [],
               "network": "publik"
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-04 GET order status"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-04 GET order status"
             ],
             "id": "8e4b812c-d2b7-43af-84e9-7ab5fc50766e",
             "source": {
@@ -7222,13 +7227,25 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Simpan referensi provider",
+              "name": "F-04 simpan referensi provider",
               "description": "Simpan referensi transaksi dari provider untuk rekonsiliasi 3.6.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -7242,14 +7259,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Simpan referensi provider"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-04 simpan referensi provider"
             ],
             "id": "e8a8ef91-58fb-4d7b-8e58-24c2f787eb7f",
             "source": {
@@ -7310,16 +7320,7 @@
             "target": {
               "cell": "6f7a5236-37f6-5727-962a-15aa9af5d970"
             },
-            "vertices": [
-              {
-                "x": 670,
-                "y": 80
-              },
-              {
-                "x": 670,
-                "y": 40
-              }
-            ]
+            "vertices": []
           }
         ]
       }
