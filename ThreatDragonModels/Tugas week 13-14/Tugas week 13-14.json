@@ -1783,8 +1783,8 @@
           },
           {
             "position": {
-              "x": 680,
-              "y": 790
+              "x": 700,
+              "y": 800
             },
             "size": {
               "width": 195,
@@ -2449,51 +2449,6 @@
             },
             "target": {
               "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
-            }
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F-09 HTTPS aksi",
-              "description": "Manajemen produk, order, akun, dan perintah pemrosesan pengiriman. Jaringan publik.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "HTTPS",
-              "threats": [],
-              "trustBoundaryIds": [],
-              "network": "publik"
-            },
-            "labels": [
-              "F-09 HTTPS aksi"
-            ],
-            "id": "9a23ac1e-6120-4cd9-a35c-b2512d42d8e7",
-            "source": {
-              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
-            },
-            "target": {
-              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
             }
           },
           {
@@ -3664,6 +3619,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -3684,14 +3651,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "4.0 → D3 log"
-                  }
-                },
-                "position": 0.5
-              }
+              "4.0 → D3 log"
             ],
             "id": "153651c6-750b-480f-8299-b4d8c59eca8b",
             "source": {
@@ -3703,7 +3663,7 @@
             "vertices": [
               {
                 "x": 920,
-                "y": 1060
+                "y": 1030
               }
             ]
           },
@@ -3746,6 +3706,51 @@
               "cell": "f87e5fa1-a9a3-423f-a6a1-926b5e276b0d"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-09 HTTPS aksi",
+              "description": "Manajemen produk, order, akun, dan perintah pemrosesan pengiriman. Jaringan publik.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": false,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": [],
+              "network": "publik"
+            },
+            "labels": [
+              "F-09 HTTPS aksi"
+            ],
+            "id": "9a23ac1e-6120-4cd9-a35c-b2512d42d8e7",
+            "source": {
+              "cell": "4ed9081b-b0be-50ff-8246-c5b84edfb732"
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae"
+            }
           },
           {
             "shape": "flow",
