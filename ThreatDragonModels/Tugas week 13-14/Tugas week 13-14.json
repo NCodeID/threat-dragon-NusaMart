@@ -2029,6 +2029,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -2043,21 +2055,14 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": true,
-              "isPublicNetwork": false,
+              "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": [],
               "network": "publik"
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-01 HTTPS / sesi"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-01 HTTPS / sesi"
             ],
             "id": "b097ffe5-07d7-4517-b485-8f8b2c3abbe9",
             "source": {
@@ -3017,7 +3022,7 @@
               "hasOpenThreats": false,
               "isBidirectional": false,
               "isEncrypted": true,
-              "isPublicNetwork": false,
+              "isPublicNetwork": true,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": [],
