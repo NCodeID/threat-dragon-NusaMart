@@ -5092,8 +5092,8 @@
           },
           {
             "position": {
-              "x": 530,
-              "y": -70
+              "x": 610,
+              "y": -120
             },
             "size": {
               "width": 240,
@@ -5752,45 +5752,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "F-02 baca akun & alamat",
-              "description": "Validasi pemilik alamat dan sesi",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-02 baca akun & alamat"
-                  }
-                },
-                "position": 0.5
-              }
-            ],
-            "id": "72dcec2a-d5cc-4b0f-9ba3-8c5d97eebc6e",
-            "source": {
-              "cell": "0446113b-08d2-53c5-8f92-e60e54ce52d1"
-            },
-            "target": {
-              "cell": "6f7a5236-37f6-5727-962a-15aa9af5d970"
-            }
-          },
-          {
-            "shape": "flow",
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "F-02 akun / alamat",
               "description": "Data tervalidasi",
               "outOfScope": false,
@@ -5823,8 +5784,8 @@
             },
             "vertices": [
               {
-                "x": 752.5,
-                "y": 33.5
+                "x": 790,
+                "y": 10
               }
             ]
           },
@@ -7208,6 +7169,67 @@
               "cell": "6e74231c-cc95-5ca3-b9a7-517dc737c706"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F-02 baca akun & alamat",
+              "description": "Validasi pemilik alamat dan sesi",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "F-02 baca akun & alamat"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "72dcec2a-d5cc-4b0f-9ba3-8c5d97eebc6e",
+            "source": {
+              "cell": "0446113b-08d2-53c5-8f92-e60e54ce52d1"
+            },
+            "target": {
+              "cell": "6f7a5236-37f6-5727-962a-15aa9af5d970"
+            },
+            "vertices": [
+              {
+                "x": 670,
+                "y": 80
+              },
+              {
+                "x": 670,
+                "y": 40
+              }
+            ]
           }
         ]
       }
