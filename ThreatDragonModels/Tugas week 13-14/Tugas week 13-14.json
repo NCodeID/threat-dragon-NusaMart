@@ -4054,8 +4054,8 @@
           },
           {
             "position": {
-              "x": 595,
-              "y": 110
+              "x": 635,
+              "y": 97
             },
             "size": {
               "width": 235,
@@ -4862,8 +4862,8 @@
           },
           {
             "position": {
-              "x": 910,
-              "y": 775
+              "x": 917.5,
+              "y": 494
             },
             "size": {
               "width": 245,
@@ -5092,8 +5092,8 @@
           },
           {
             "position": {
-              "x": 910,
-              "y": 925
+              "x": 997.5,
+              "y": -10
             },
             "size": {
               "width": 240,
@@ -5550,6 +5550,121 @@
             }
           },
           {
+            "position": {
+              "x": 1420,
+              "y": 925
+            },
+            "size": {
+              "width": 245,
+              "height": 87
+            },
+            "attrs": {
+              "text": {
+                "text": "D3 Log Aplikasi"
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "zIndex": 5,
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "9fd19c7f-203e-4d60-a480-1ca25c0d2e57"
+                },
+                {
+                  "group": "right",
+                  "id": "3304b579-a641-4e2d-8259-6d76cbf657e3"
+                },
+                {
+                  "group": "bottom",
+                  "id": "8d6b62ae-20d2-419a-96b5-855d8ad1883c"
+                },
+                {
+                  "group": "left",
+                  "id": "df0202e1-a565-46b1-928e-a80978d26a34"
+                }
+              ]
+            },
+            "id": "b95ac7f3-ad56-4b6b-9bc4-130e045f550c",
+            "data": {
+              "name": "D3 Log Aplikasi",
+              "description": "Catatan perubahan status order (SEC-11).",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": true,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            }
+          },
+          {
             "shape": "flow",
             "width": 200,
             "height": 100,
@@ -5708,8 +5823,8 @@
             },
             "vertices": [
               {
-                "x": 590,
-                "y": 260
+                "x": 752.5,
+                "y": 33.5
               }
             ]
           },
@@ -5915,8 +6030,8 @@
             },
             "vertices": [
               {
-                "x": 1290,
-                "y": 490
+                "x": 1280,
+                "y": 410
               }
             ]
           },
@@ -5961,7 +6076,7 @@
             "vertices": [
               {
                 "x": 1230,
-                "y": 470
+                "y": 420
               }
             ]
           },
@@ -6128,8 +6243,8 @@
             },
             "vertices": [
               {
-                "x": 1120,
-                "y": 490
+                "x": 1200,
+                "y": 790
               }
             ]
           },
@@ -6507,7 +6622,13 @@
             },
             "target": {
               "cell": "394bcdae-466b-5239-bda1-73b22b58446c"
-            }
+            },
+            "vertices": [
+              {
+                "x": 1140,
+                "y": 760
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -6627,8 +6748,8 @@
             },
             "vertices": [
               {
-                "x": 1050,
-                "y": 601.5
+                "x": 1010,
+                "y": 640
               }
             ]
           },
@@ -6802,8 +6923,8 @@
             },
             "vertices": [
               {
-                "x": 860,
-                "y": 540
+                "x": 752.5,
+                "y": 440
               }
             ]
           },
@@ -6847,8 +6968,8 @@
             },
             "vertices": [
               {
-                "x": 920,
-                "y": 510
+                "x": 850,
+                "y": 430
               }
             ]
           },
@@ -7001,121 +7122,6 @@
               "y": 1140
             },
             "vertices": []
-          },
-          {
-            "position": {
-              "x": 1120,
-              "y": 925
-            },
-            "size": {
-              "width": 245,
-              "height": 87
-            },
-            "attrs": {
-              "text": {
-                "text": "D3 Log Aplikasi"
-              }
-            },
-            "visible": true,
-            "shape": "store",
-            "zIndex": 5,
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "9fd19c7f-203e-4d60-a480-1ca25c0d2e57"
-                },
-                {
-                  "group": "right",
-                  "id": "3304b579-a641-4e2d-8259-6d76cbf657e3"
-                },
-                {
-                  "group": "bottom",
-                  "id": "8d6b62ae-20d2-419a-96b5-855d8ad1883c"
-                },
-                {
-                  "group": "left",
-                  "id": "df0202e1-a565-46b1-928e-a80978d26a34"
-                }
-              ]
-            },
-            "id": "b95ac7f3-ad56-4b6b-9bc4-130e045f550c",
-            "data": {
-              "name": "D3 Log Aplikasi",
-              "description": "Catatan perubahan status order (SEC-11).",
-              "type": "tm.Store",
-              "isTrustBoundary": false,
-              "outOfScope": false,
-              "reasonOutOfScope": "",
-              "threats": [],
-              "hasOpenThreats": false,
-              "isALog": true,
-              "storesCredentials": false,
-              "isEncrypted": false,
-              "isSigned": false
-            }
           },
           {
             "shape": "flow",
