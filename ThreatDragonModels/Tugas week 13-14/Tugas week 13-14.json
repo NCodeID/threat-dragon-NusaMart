@@ -1784,7 +1784,7 @@
           {
             "position": {
               "x": 680,
-              "y": 832.5
+              "y": 790
             },
             "size": {
               "width": 195,
@@ -1907,7 +1907,7 @@
           {
             "position": {
               "x": 1310,
-              "y": 720
+              "y": 30
             },
             "size": {
               "width": 195,
@@ -3670,66 +3670,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "3.0 → D3 log",
-              "description": "Catat log aktivitas aplikasi ke D3.",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "3.0 → D3 log"
-                  }
-                },
-                "position": 0.5
-              }
-            ],
-            "id": "262beb8d-9466-4add-9d57-6ac244b2376b",
-            "source": {
-              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
-            },
-            "target": {
-              "cell": "85f0333f-9554-40e8-a85b-0dad89fd4560"
-            },
-            "vertices": [
-              {
-                "x": 777.5,
-                "y": 750
-              }
-            ],
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead",
-                "boundary",
-                "button-remove",
-                "vertices",
-                "source-arrowhead",
-                "target-arrowhead"
-              ],
-              "name": null
-            }
-          },
-          {
-            "shape": "flow",
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "4.0 → D3 log",
               "description": "Catat log aktivitas aplikasi ke D3.",
               "outOfScope": false,
@@ -3805,10 +3745,66 @@
             "target": {
               "cell": "f87e5fa1-a9a3-423f-a6a1-926b5e276b0d"
             },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "3.0 → D3 log",
+              "description": "Catat log aktivitas aplikasi ke D3.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "3.0 → D3 log"
+                  }
+                },
+                "position": 0.5
+              }
+            ],
+            "id": "262beb8d-9466-4add-9d57-6ac244b2376b",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "85f0333f-9554-40e8-a85b-0dad89fd4560"
+            },
             "vertices": [
               {
-                "x": 1540,
-                "y": 480
+                "x": 890,
+                "y": 700
+              },
+              {
+                "x": 777.5,
+                "y": 750
               }
             ]
           }
