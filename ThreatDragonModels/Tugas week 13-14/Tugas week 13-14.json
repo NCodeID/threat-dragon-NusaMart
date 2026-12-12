@@ -5132,8 +5132,8 @@
           },
           {
             "position": {
-              "x": 610,
-              "y": -120
+              "x": 932.5,
+              "y": 300
             },
             "size": {
               "width": 240,
@@ -6089,6 +6089,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6102,21 +6114,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-05 order & nominal"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-05 order & nominal"
             ],
             "id": "0cf326f1-6e61-44bf-89af-0794d559151d",
             "source": {
@@ -6128,6 +6133,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6141,21 +6158,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-05 buat bayar"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-05 buat bayar"
             ],
             "id": "0037f52b-44be-4e96-8f26-b2236c2e582f",
             "source": {
@@ -6167,6 +6177,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6180,21 +6202,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-05 instruksi VA/QRIS"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-05 instruksi VA/QRIS"
             ],
             "id": "49cf3dfa-4ee8-4443-80fa-b3e5ca821cba",
             "source": {
@@ -6212,6 +6227,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6225,21 +6252,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-05 instruksi bayar"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-05 instruksi bayar"
             ],
             "id": "a0fde4ad-05f3-46ea-ad6e-df64ef573355",
             "source": {
@@ -6347,6 +6367,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6360,7 +6392,7 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
@@ -6368,14 +6400,7 @@
               "network": "publik"
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-06 webhook"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-06 webhook"
             ],
             "id": "4fa0dd51-bc6c-40b7-9162-b5f6eb6e94d5",
             "source": {
@@ -6393,6 +6418,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6406,21 +6443,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-06 teruskan webhook"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-06 teruskan webhook"
             ],
             "id": "aaef2a31-cfec-4880-8c8c-a753935941bb",
             "source": {
@@ -6438,6 +6468,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6451,21 +6493,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-06 event tervalidasi*"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-06 event tervalidasi*"
             ],
             "id": "0e13e7a6-d039-40d1-8689-10938bb642e4",
             "source": {
@@ -6639,6 +6674,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6652,21 +6699,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-11 email order"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-11 email order"
             ],
             "id": "eae8c5fe-9ee6-464a-aea4-4f536d7727c3",
             "source": {
@@ -6717,6 +6757,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6730,21 +6782,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-06 ACK webhook"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-06 ACK webhook"
             ],
             "id": "028c4251-5c93-4574-9c97-d2b0424de570",
             "source": {
@@ -6762,6 +6807,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -6775,21 +6832,14 @@
               "reasonOutOfScope": "",
               "hasOpenThreats": false,
               "isBidirectional": false,
-              "isEncrypted": false,
+              "isEncrypted": true,
               "isPublicNetwork": false,
               "protocol": "HTTPS",
               "threats": [],
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-06 HTTP ACK"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-06 HTTP ACK"
             ],
             "id": "c044222b-bc7c-4d2b-a4db-826e14f8c1fd",
             "source": {
